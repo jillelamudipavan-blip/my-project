@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Modern & Minimal</title>
+    <meta name="description" content="A modern, responsive personal portfolio website showcasing my skills and projects.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="d.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header__container">
+            <a href="#" class="logo">Portfolio.</a>
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="#hero" class="nav__link">Home</a></li>
+                    <li class="nav__item"><a href="#about" class="nav__link">About</a></li>
+                    <li class="nav__item"><a href="#skills" class="nav__link">Skills</a></li>
+                    <li class="nav__item"><a href="#experience" class="nav__link">Experience</a></li>
+                    <li class="nav__item"><a href="#projects" class="nav__link">Projects</a></li>
+                    <li class="nav__item"><a href="#contact" class="nav__link">Contact</a></li>
+                </ul>
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Dark Mode">
+                    <svg class="icon icon-sun" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+                    </svg>
+                    <svg class="icon icon-moon hidden" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+                    </svg>
+                </button>
+                <button class="mobile-toggle" aria-label="Toggle Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section id="hero" class="hero section">
+            <div class="container hero__container">
+                <div class="hero__content">
+                    <span class="hero__greeting">Hello, I'm</span>
+                    <h1 class="hero__title">Alex Dev.</h1>
+                    <h2 class="hero__subtitle">Creative Developer & <span class="highlight">UI/UX Enthusiast</span>.</h2>
+                    <p class="hero__description">I build accessible, pixel-perfect, and performant web experiences.</p>
+                    <div class="hero__actions">
+                        <a href="#projects" class="btn btn--primary">View Projects</a>
+                        <a href="#contact" class="btn btn--outline">Contact Me</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="about" class="about section">
+            <div class="container">
+                <h2 class="section__title">About Me</h2>
+                <div class="about__content">
+                    <div class="about__text">
+                        <p>I am a passionate developer with a knack for creating elegant solutions in the least amount of time. I specialize in building responsive websites and applications using modern technologies.</p>
+                        <p>When I'm not coding, you can find me exploring the outdoors, reading about new tech trends, or experimenting with digital art.</p>
+                    </div>
+                    <!-- Placeholder for image, can be replaced later -->
+                    <div class="about__visual">
+                        <div class="visual-placeholder"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="skills" class="skills section">
+             <div class="container">
+                <h2 class="section__title">My Skills</h2>
+                <div class="skills__grid">
+                    <!-- Skills will be properly styled in CSS -->
+                    <div class="skill-card">HTML5</div>
+                    <div class="skill-card">CSS3</div>
+                    <div class="skill-card">JavaScript</div>
+                    <div class="skill-card">React</div>
+                    <div class="skill-card">Node.js</div>
+                    <div class="skill-card">Git</div>
+                    <div class="skill-card">UI Design</div>
+                    <div class="skill-card">Accessibility</div>
+                </div>
+            </div>
+        </section>
+        <section id="experience" class="section">
+            <div class="container">
+                 <h2 class="section__title">Experience</h2>
+                 <div class="timeline">
+                     <div class="timeline__item">
+                         <div class="timeline__date">2024 - Present</div>
+                         <div class="timeline__content">
+                             <h3>Senior Frontend Developer</h3>
+                             <p class="timeline__company">Tech Corp Inc.</p>
+                             <p>Leading the frontend team, architecting scalable solutions, and mentoring junior developers.</p>
+                         </div>
+                     </div>
+                     <div class="timeline__item">
+                         <div class="timeline__date">2022 - 2024</div>
+                         <div class="timeline__content">
+                             <h3>Web Developer</h3>
+                             <p class="timeline__company">Creative Studio</p>
+                             <p>Developed responsive websites for various clients, ensuring high performance and SEO optimization.</p>
+                         </div>
+                     </div>
+                 </div>
+            </div>
+        </section>
+        <section id="projects" class="projects section">
+            <div class="container">
+                <h2 class="section__title">Featured Projects</h2>
+                <div class="projects__grid">
+                    <article class="project-card">
+                        <div class="project-card__image"></div>
+                        <div class="project-card__content">
+                            <h3>Project One</h3>
+                            <p>A web application that solves real-world problems. Built with React and Node.js.</p>
+                            <div class="project-card__tags">
+                                <span>React</span><span>Node</span>
+                            </div>
+                            <div class="project-card__links">
+                                <a href="#" target="_blank">Demo</a>
+                                <a href="#" target="_blank">Code</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="project-card">
+                        <div class="project-card__image"></div>
+                        <div class="project-card__content">
+                            <h3>Project Two</h3>
+                            <p>An e-commerce platform with a custom shopping cart and payment integration.</p>
+                            <div class="project-card__tags">
+                                <span>JavaScript</span><span>API</span>
+                            </div>
+                            <div class="project-card__links">
+                                <a href="#" target="_blank">Demo</a>
+                                <a href="#" target="_blank">Code</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="project-card">
+                        <div class="project-card__image"></div>
+                        <div class="project-card__content">
+                            <h3>Project Three</h3>
+                            <p>A minimalist personal blog with a custom CMS.</p>
+                             <div class="project-card__tags">
+                                <span>HTML</span><span>CSS</span>
+                            </div>
+                            <div class="project-card__links">
+                                <a href="#" target="_blank">Demo</a>
+                                <a href="#" target="_blank">Code</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section id="contact" class="contact section">
+            <div class="container">
+                <h2 class="section__title">Get In Touch</h2>
+                <div class="contact__content">
+                    <p class="contact__text">I'm currently available for freelance work. If you have a project that you want to get started, think you need my help with something or just fancy saying hey, then get in touch.</p>
+                    <form class="contact__form">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn--primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="container footer__container">
+            <p>&copy; 2024 Alex Dev. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#" aria-label="GitHub">GitHub</a>
+                <a href="#" aria-label="LinkedIn">LinkedIn</a>
+                <a href="#" aria-label="Twitter">Twitter</a>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
